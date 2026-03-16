@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nutrición y Alimentación — Santiago Palacio Tovar</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+  <span class="mm">Actividad académica · SENA</span>
+  <span>Santiago Palacio Tovar</span>
+  <span class="mm">Nutrición y Alimentación · 2025</span>
+</div>
+
+<!-- HERO — imagen de fondo -->
+<div class="hero">
+  <div class="hero-img"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div>
+      <div class="hero-kicker">Conceptos básicos en alimentación</div>
+      <h1 class="hero-title">Grupos de<br><em>alimentos</em><br>y nutrición</h1>
+      <div class="hero-byline">
+        <span>
+          <strong>Santiago Palacio Tovar</strong>
+          <small>Estudiante</small>
+        </span>
+        <span>
+          <strong></strong>
+          <small>Fuente bibliográfica · 2016 || Martínez Zazo & Pedrón Giner</small>
+        </span>
+      </div>
+    </div>
+    <div class="hero-nav">
+      <div class="hn-title">Contenido</div>
+      <ul class="hn-list">
+        <li onclick="document.getElementById('s1').scrollIntoView({behavior:'smooth'})">
+          <span class="hn-num">01</span><span class="hn-dot" style="background:#f0a060"></span>Grupos de alimentos
+        </li>
+        <li onclick="document.getElementById('s2').scrollIntoView({behavior:'smooth'})">
+          <span class="hn-num">02</span><span class="hn-dot" style="background:#7ab0e0"></span>Menú diario personal
+        </li>
+        <li onclick="document.getElementById('s3').scrollIntoView({behavior:'smooth'})">
+          <span class="hn-num">03</span><span class="hn-dot" style="background:#e08060"></span>Comparación nutricional
+        </li>
+        <li onclick="document.getElementById('s4').scrollIntoView({behavior:'smooth'})">
+          <span class="hn-num">04</span><span class="hn-dot" style="background:#90b870"></span>Reflexión y mejoras
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="page">
+
+  <!-- 01 GRUPOS -->
+  <div class="sec-label" id="s1">
+    <span class="slt">01 — Grupos de alimentos</span>
+    <div class="slr"></div>
+  </div>
+
+  <div class="groups-grid">
+
+    <div class="gc g1" onclick="tog(0)">
+      <div class="gc-img">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&q=80" alt="Cereales y pan" loading="lazy">
+        <div class="gc-img-overlay"></div>
+        <div class="gc-img-label">Energético</div>
+      </div>
+      <div class="gc-body">
+        <div class="gc-type">Grupo 1</div>
+        <div class="gc-name">Cereales, Patatas y Azúcares</div>
+        <div class="gc-ex">Arroz, pasta, pan, avena, patata</div>
+        <div class="gc-cta">Ver nutrientes <span>›</span></div>
+      </div>
+    </div>
+
+    <div class="gc g2" onclick="tog(1)">
+      <div class="gc-img">
+        <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=500&q=80" alt="Aceite de oliva" loading="lazy">
+        <div class="gc-img-overlay"></div>
+        <div class="gc-img-label">Energético</div>
+      </div>
+      <div class="gc-body">
+        <div class="gc-type">Grupo 2</div>
+        <div class="gc-name">Alimentos Grasos y Aceites</div>
+        <div class="gc-ex">Aceite de oliva, mantequilla, nueces</div>
+        <div class="gc-cta">Ver nutrientes <span>›</span></div>
+      </div>
+    </div>
+
+    <div class="gc g3" onclick="tog(2)">
+      <div class="gc-img">
+        <img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=500&q=80" alt="Proteínas" loading="lazy">
+        <div class="gc-img-overlay"></div>
+        <div class="gc-img-label">Plástico</div>
+      </div>
+      <div class="gc-body">
+        <div class="gc-type">Grupo 3</div>
+        <div class="gc-name">Carnes, Huevos, Pescados y Legumbres</div>
+        <div class="gc-ex">Pollo, salmón, lentejas, huevo</div>
+        <div class="gc-cta">Ver nutrientes <span>›</span></div>
+      </div>
+    </div>
+
+    <div class="gc g4" onclick="tog(3)">
+      <div class="gc-img">
+        <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?w=500&q=80" alt="Lácteos" loading="lazy">
+        <div class="gc-img-overlay"></div>
+        <div class="gc-img-label">Plástico</div>
+      </div>
+      <div class="gc-body">
+        <div class="gc-type">Grupo 4</div>
+        <div class="gc-name">Leche y Derivados</div>
+        <div class="gc-ex">Leche, yogur, queso fresco, kéfir</div>
+        <div class="gc-cta">Ver nutrientes <span>›</span></div>
+      </div>
+    </div>
+
+    <div class="gc g5" onclick="tog(4)">
+      <div class="gc-img">
+        <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500&q=80" alt="Verduras" loading="lazy">
+        <div class="gc-img-overlay"></div>
+        <div class="gc-img-label">Regulador</div>
+      </div>
+      <div class="gc-body">
+        <div class="gc-type">Grupo 5</div>
+        <div class="gc-name">Verduras y Hortalizas</div>
+        <div class="gc-ex">Espinacas, zanahoria, pimiento, tomate</div>
+        <div class="gc-cta">Ver nutrientes <span>›</span></div>
+      </div>
+    </div>
+
+    <div class="gc g6" onclick="tog(5)">
+      <div class="gc-img">
+        <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=500&q=80" alt="Frutas" loading="lazy">
+        <div class="gc-img-overlay"></div>
+        <div class="gc-img-label">Regulador</div>
+      </div>
+      <div class="gc-body">
+        <div class="gc-type">Grupo 6</div>
+        <div class="gc-name">Frutas y Derivados</div>
+        <div class="gc-ex">Naranja, kiwi, manzana, fresas</div>
+        <div class="gc-cta">Ver nutrientes <span>›</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PANELS -->
+  <div id="p0" class="gp" style="--pa:#b07a10"></div>
+  <div id="p1" class="gp" style="--pa:#c05020"></div>
+  <div id="p2" class="gp" style="--pa:#1a5fa0"></div>
+  <div id="p3" class="gp" style="--pa:#0e6a50"></div>
+  <div id="p4" class="gp" style="--pa:#4a7010"></div>
+  <div id="p5" class="gp" style="--pa:#a03060"></div>
+
+  <!-- 02 MENÚ -->
+  <div class="bdiv" id="s2">
+    <div class="bd-num">02</div>
+    <div>
+      <div class="bd-label">Análisis personal</div>
+      <div class="bd-title">Menú diario<br>registrado</div>
+    </div>
+    <div class="bd-rule"></div>
+  </div>
+
+  <div class="menu-wrap">
+    <div class="msb">
+      <div class="msb-title">Un día típico en mi alimentación</div>
+      <div class="ms-st warn"><div class="ms-st-n">5</div><div class="ms-st-l">tiempos de comida</div></div>
+      <div class="ms-st bad"><div class="ms-st-n">1</div><div class="ms-st-l">omitido (onces)</div></div>
+      <div class="ms-st bad"><div class="ms-st-n">0</div><div class="ms-st-l">frutas enteras</div></div>
+      <div class="ms-st bad"><div class="ms-st-n">3</div><div class="ms-st-l">ultraprocesados</div></div>
+    </div>
+    <div class="menu-rows">
+      <div class="mr">
+        <div class="mr-t"><div class="mrt-l">07:00 am</div><div class="mrt-n">Desayuno</div></div>
+        <div class="mr-f">
+          <span>Café con leche entera, dos tostadas de pan blanco con mantequilla, jugo de naranja en caja.</span>
+          <div class="ftags">
+            <span class="ft ok">lácteo</span>
+            <span class="ft warn">pan blanco</span>
+            <span class="ft bad">jugo industrial</span>
+            <span class="ft bad">mantequilla</span>
+          </div>
+        </div>
+      </div>
+      <div class="mr">
+        <div class="mr-t"><div class="mrt-l">10:00 am</div><div class="mrt-n">Media mañana</div></div>
+        <div class="mr-f">
+          <span>Paquete de galletas de chocolate y una gaseosa.</span>
+          <div class="ftags">
+            <span class="ft bad">azúcar refinada</span>
+            <span class="ft bad">grasa saturada</span>
+            <span class="ft bad">bebida azucarada</span>
+          </div>
+        </div>
+      </div>
+      <div class="mr">
+        <div class="mr-t"><div class="mrt-l">01:00 pm</div><div class="mrt-n">Almuerzo</div></div>
+        <div class="mr-f">
+          <span>Arroz blanco, pechuga de pollo frita, ensalada de lechuga con tomate y agua.</span>
+          <div class="ftags">
+            <span class="ft ok">proteína</span>
+            <span class="ft ok">verdura</span>
+            <span class="ft warn">arroz blanco</span>
+            <span class="ft bad">fritura</span>
+          </div>
+        </div>
+      </div>
+      <div class="mr skip">
+        <div class="mr-t"><div class="mrt-l">04:00 pm</div><div class="mrt-n">Onces</div></div>
+        <div class="mr-f">Comida omitida — no se realizó ninguna ingesta en este tiempo.</div>
+      </div>
+      <div class="mr">
+        <div class="mr-t"><div class="mrt-l">07:00 pm</div><div class="mrt-n">Cena</div></div>
+        <div class="mr-f">
+          <span>Sopa instantánea de sobre y pan de molde.</span>
+          <div class="ftags">
+            <span class="ft bad">ultraprocesado</span>
+            <span class="ft bad">exceso de sodio</span>
+            <span class="ft warn">pan de molde</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- STRIP de imágenes entre secciones -->
+  <div class="img-strip">
+    <div class="img-strip-item">
+      <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=400&q=80" alt="Comida saludable" loading="lazy">
+      <div class="img-strip-caption">Dieta equilibrada</div>
+    </div>
+    <div class="img-strip-item">
+      <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80" alt="Ensalada" loading="lazy">
+      <div class="img-strip-caption">Verduras frescas</div>
+    </div>
+    <div class="img-strip-item">
+      <img src="https://images.unsplash.com/photo-1519996529931-28324d5a630e?q=80" alt="Frutas" loading="lazy">
+      <div class="img-strip-caption">Frutas y vitaminas</div>
+    </div>
+    <div class="img-strip-item">
+      <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=400&q=80" alt="Proteínas" loading="lazy">
+      <div class="img-strip-caption">Proteínas magras</div>
+    </div>
+  </div>
+
+  <!-- 03 COMPARACIÓN -->
+  <div class="bdiv" id="s3">
+    <div class="bd-num">03</div>
+    <div>
+      <div class="bd-label">Evaluación nutricional</div>
+      <div class="bd-title">Comparación con<br>las recomendaciones</div>
+    </div>
+    <div class="bd-rule"></div>
+  </div>
+
+  <div class="comp-lead">
+    <div class="cl-text">"¿Qué tan lejos está<br>mi dieta del ideal<br>nutricional?"</div>
+    <div class="legend">
+      <div style="font-family:var(--ff-m);font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:var(--faint);margin-bottom:6px;">Convenciones</div>
+      <div class="lg-row"><div class="lg-dot" style="background:var(--red-bg);border:1px solid var(--accent)"></div>Déficit o exceso — requiere corrección</div>
+      <div class="lg-row"><div class="lg-dot" style="background:var(--gold-bg);border:1px solid #b89a4a"></div>Parcialmente cumplido — mejorable</div>
+      <div class="lg-row"><div class="lg-dot" style="background:var(--sage-bg);border:1px solid var(--sage)"></div>Dentro del rango recomendado</div>
+    </div>
+  </div>
+
+  <table class="ct">
+    <thead>
+      <tr>
+        <th style="width:110px">Aspecto</th>
+        <th>Mi menú</th>
+        <th>Lo que indica el artículo</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="td-a">Cereales</td><td><span class="sp sp-w">Parcial</span>Presentes (arroz, pan), pero en versión refinada</td><td class="td-r">4–6 raciones/día; <strong>preferir integrales</strong> por mayor fibra y menor índice glucémico</td></tr>
+      <tr><td class="td-a">Frutas</td><td><span class="sp sp-b">Déficit</span>Solo jugo procesado de caja, sin fibra</td><td class="td-r"><strong>Mínimo 3 raciones de fruta entera al día.</strong> El zumo no la sustituye</td></tr>
+      <tr><td class="td-a">Verduras</td><td><span class="sp sp-b">Déficit</span>Una pequeña ensalada de lechuga y tomate</td><td class="td-r"><strong>2 o más raciones diarias.</strong> Preferir crudas o al vapor</td></tr>
+      <tr><td class="td-a">Proteínas</td><td><span class="sp sp-w">Limitado</span>Solo pechuga de pollo, preparada frita</td><td class="td-r">Carnes <strong>magras 3–4 veces/semana</strong>, alternadas con pescado, huevo y legumbres</td></tr>
+      <tr><td class="td-a">Lácteos</td><td><span class="sp sp-b">Déficit</span>Una sola ración (leche en el desayuno)</td><td class="td-r"><strong>2–4 raciones diarias</strong> para cubrir calcio, fósforo y vitaminas A y D</td></tr>
+      <tr><td class="td-a">Grasas</td><td><span class="sp sp-b">Exceso</span>Mantequilla saturada + fritura</td><td class="td-r">Preferir <strong>aceite de oliva virgen.</strong> Grasas saturadas &lt; 7–8% del total calórico</td></tr>
+      <tr><td class="td-a">Azúcares</td><td><span class="sp sp-b">Exceso</span>Galletas, gaseosa, sopa instantánea</td><td class="td-r">Consumo <strong>ocasional.</strong> El exceso se asocia a obesidad y resistencia a la insulina</td></tr>
+      <tr><td class="td-a">Hidratación</td><td><span class="sp sp-b">Inadecuada</span>Gaseosa y jugo industrial</td><td class="td-r"><strong>El agua debe ser la bebida principal</strong> a lo largo del día</td></tr>
+      <tr><td class="td-a">Tiempos de comida</td><td><span class="sp sp-w">Incompleto</span>Se omiten las onces</td><td class="td-r">Dieta <strong>variada y distribuida</strong> en todos los tiempos de comida</td></tr>
+    </tbody>
+  </table>
+
+  <!-- 04 REFLEXIÓN -->
+  <div class="bdiv" id="s4">
+    <div class="bd-num">04</div>
+    <div>
+      <div class="bd-label">Conclusión</div>
+      <div class="bd-title">Reflexión personal<br>y plan de mejora</div>
+    </div>
+    <div class="bd-rule"></div>
+  </div>
+
+  <div class="ref">
+    <div class="ref-l">
+      <div class="ref-eye">Reflexión personal</div>
+      <div class="ref-q">Mi dieta presenta un déficit claro en <strong>frutas enteras, verduras y lácteos</strong>, con exceso de <strong>azúcares simples y grasas saturadas</strong> provenientes de ultraprocesados.</div>
+      <div class="ref-body">El artículo resalta que la base de la alimentación deben ser los hidratos de carbono complejos, las frutas y verduras como fuente de vitaminas y fibra, y las proteínas equilibradas entre origen animal y vegetal. Comparando ese ideal con mi menú registrado, queda evidente que los alimentos ultraprocesados ocupan un espacio que debería pertenecer a preparaciones naturales con mayor densidad nutricional.</div>
+    </div>
+    <div class="ref-r">
+      <div class="ref-r-title">Acciones de mejora identificadas</div>
+      <div class="mi"><div class="mi-n">1</div><div class="mi-t">Reemplazar el jugo de caja por fruta entera: naranja, guayaba o manzana</div></div>
+      <div class="mi"><div class="mi-n">2</div><div class="mi-t">Incluir legumbres al menos dos veces por semana: lentejas, garbanzos o fríjoles</div></div>
+      <div class="mi"><div class="mi-n">3</div><div class="mi-t">Agregar un yogur o queso en las onces para alcanzar 2–4 raciones de lácteos</div></div>
+      <div class="mi"><div class="mi-n">4</div><div class="mi-t">Sustituir la sopa instantánea por una sopa casera con verduras y proteína magra</div></div>
+      <div class="mi"><div class="mi-n">5</div><div class="mi-t">Usar aceite de oliva en lugar de mantequilla y preferir el horno o vapor a la fritura</div></div>
+      <div class="mi"><div class="mi-n">6</div><div class="mi-t">Tomar agua como bebida principal y eliminar la gaseosa de la rutina diaria</div></div>
+    </div>
+  </div>
+
+</div><!-- end .page -->
+
+<!-- IMAGEN DE CIERRE -->
+<div class="closing-img">
+  <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1400&q=80" alt="Alimentación saludable" loading="lazy">
+  <div class="closing-img-overlay">
+    <div>
+      <div class="ci-quote">"Es imprescindible elaborar una dieta equilibrada que incluya alimentos de todos los grupos en la proporción adecuada."</div>
+      <div class="ci-attr">— Martínez Zazo & Pedrón Giner, Conceptos Básicos en Alimentación (2016)</div>
+    </div>
+  </div>
+</div>
+
+<div class="pf">
+  <div>Actividad: Nutrición y Alimentación · Martínez Zazo & Pedrón Giner, 2016</div>
+  <div class="pf-r">Santiago Palacio Tovar</div>
+</div>
+
+<script>
+const gs=[
+  {t:"Cereales, Patatas y Azúcares",tp:"Alimento Energético",
+   n:["Hidratos de carbono complejos (almidón)","Fibra dietética — especialmente en integrales","Vitaminas del grupo B","Minerales: fósforo, potasio, magnesio, calcio","Proteínas de buena calidad (déficit en lisina)"],
+   b:["Principal fuente de energía del organismo (4 kcal/g)","Absorción lenta → menor pico glucémico","Regulación del tránsito intestinal por la fibra","Complemento proteico al combinarse con legumbres","Muy bajo contenido en grasa saturada"],
+   r:"Recomendación: <strong>4–6 raciones</strong> de cereales o derivados al día. Preferir variedades integrales por mayor fibra y micronutrientes."},
+  {t:"Alimentos Grasos y Aceites",tp:"Alimento Energético",
+   n:["Ácidos grasos monoinsaturados — aceite de oliva (oleico)","Omega-3 y Omega-6 — aceites de pescado (DHA, EPA)","Vitaminas liposolubles A y D","Grasas saturadas en productos animales (limitar)","Ácidos grasos esenciales que el cuerpo no sintetiza"],
+   b:["Aceite de oliva: reduce LDL, eleva HDL — cardioprotector","Omega-3: protege neuronas, retina y memoria","Vehículo de absorción de vitaminas A, D, E y K","Formación y mantenimiento de membranas celulares","Precursor de hormonas esteroideas"],
+   r:"Preferir <strong>aceite de oliva virgen extra</strong>. Evitar grasas trans. Las grasas deben representar el 30–35% del total calórico."},
+  {t:"Carnes, Huevos, Pescados, Legumbres y Frutos Secos",tp:"Alimento Plástico",
+   n:["Proteínas de alto valor biológico (todos los aa. esenciales)","Hierro, zinc y fósforo — especialmente en carnes rojas","Omega-3 DHA y EPA — especialmente en pescado azul","Vitaminas B₁, B₂, B₁₂, A y D — pescados","Fibra, calcio e hierro en legumbres; vit. E en frutos secos"],
+   b:["Construcción y reparación de tejidos musculares y óseos","Huevo: proteína de mayor calidad biológica (100% utilización)","Pescado azul: protege corazón, cerebro y retina","Legumbres: controlan glucemia y salud digestiva","Frutos secos: antioxidantes, omega-3, calcio y magnesio"],
+   r:"Carnes magras: <strong>3–4 raciones/semana</strong>. Pescado: 3–4/semana. Huevos: 3–4/semana. Legumbres: 4 raciones/semana."},
+  {t:"Leche y Derivados",tp:"Alimento Plástico",
+   n:["Proteínas de alta calidad: caseína y seroproteínas","Calcio y fósforo con mayor biodisponibilidad de la dieta","Vitaminas A, D, B₂ y B₁₂","Lactosa — facilita la absorción de calcio","Probióticos en el yogur"],
+   b:["Formación y mantenimiento de huesos y dientes","Yogur: mejor tolerado en intolerancia a la lactosa","Fuente principal y más eficiente de calcio","Queso: proteínas de alta digestibilidad","Probióticos: equilibrio de la microbiota intestinal"],
+   r:"<strong>2–4 raciones de lácteos al día.</strong> En adultos con sobrepeso, preferir versiones desnatadas."},
+  {t:"Verduras y Hortalizas",tp:"Alimento Regulador",
+   n:["Agua — 80 al 90% de su composición total","Vitamina C — pimientos, espinacas, col, perejil","Vitamina A / betacarotenos — zanahoria, tomate, pimiento","Ácido fólico — verduras de hoja verde","Potasio, hierro y calcio"],
+   b:["Regulan el funcionamiento del aparato digestivo","Muy bajas en calorías — ideales para control de peso","Protección cardiovascular por potasio y fibra","Acción antioxidante y antiinflamatoria","Recomendadas en dietas hipoprotéicas"],
+   r:"<strong>2 o más raciones diarias.</strong> Al menos una en crudo. Preferir cocción al vapor para conservar vitaminas."},
+  {t:"Frutas y Derivados",tp:"Alimento Regulador",
+   n:["Agua — hasta el 85% del peso de la fruta","Azúcares simples: glucosa, fructosa y sacarosa","Vitamina C — kiwi (93 mg/100g), fresas, cítricos","Provitamina A — albaricoque y mandarina","Ácido fólico — fresas, naranja, kiwi; potasio en aguacate"],
+   b:["Índice glucémico bajo-medio → glucosa gradual","Alta capacidad antioxidante: cerezas, fresas, manzana","Aguacate: grasas monoinsaturadas y vitaminas liposolubles","Fibra reguladora del tránsito intestinal","Principal fuente de vitaminas C y A en la dieta"],
+   r:"<strong>3 o más raciones de fruta fresca al día.</strong> El zumo no sustituye la fruta entera por pérdida de fibra."}
+];
+
+let active=-1;
+function tog(i){
+  const cells=document.querySelectorAll('.gc');
+  const panels=[0,1,2,3,4,5].map(n=>document.getElementById('p'+n));
+  if(active===i){panels[i].classList.remove('open');cells[i].classList.remove('open');active=-1;return;}
+  if(active!==-1){panels[active].classList.remove('open');cells[active].classList.remove('open');}
+  active=i; cells[i].classList.add('open');
+  const g=gs[i];
+  panels[i].innerHTML=`
+    <div class="ph"><div class="ph-title">${g.t}</div><div class="ph-type">${g.tp}</div></div>
+    <div class="pc">
+      <div><div class="pch">Nutrientes principales</div><ul class="pl">${g.n.map(x=>`<li><span class="pld">—</span>${x}</li>`).join('')}</ul></div>
+      <div><div class="pch">Beneficios para la salud</div><ul class="pl">${g.b.map(x=>`<li><span class="pld">—</span>${x}</li>`).join('')}</ul></div>
+    </div>
+    <div class="pr">${g.r}</div>`;
+  panels[i].classList.add('open');
+  setTimeout(()=>panels[i].scrollIntoView({behavior:'smooth',block:'nearest'}),40);
+}
+</script>
+</body>
+</html>
